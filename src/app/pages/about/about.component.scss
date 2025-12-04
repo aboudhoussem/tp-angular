@@ -1,0 +1,18 @@
+/* About Page Styling */
+p {
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+h5 i {
+  color: #0d6efd;
+}
+
+.border {
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.border:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0.5rem 1rem rgba(0,0,0,0.15);
+}

@@ -1,0 +1,195 @@
+<nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+  <div class="container-fluid">
+
+    <a class="navbar-brand" routerLink="/home">ChatAi</a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav me-auto">
+        <li class="nav-item">
+          <a class="nav-link active" routerLink="/home">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" routerLink="/chatbot">Chatbot</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" routerLink="/about">About</a>
+        </li>
+      </ul>
+
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+            {{ username }}
+          </a>
+          <ul class="dropdown-menu dropdown-menu-end">
+            <li><a class="dropdown-item" routerLink="/profile">Profile</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" (click)="logout()">Logout</a></li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+
+  </div>
+</nav>
+
+
+
+
+
+
+<div class="container mt-5">
+
+  <!-- HERO SECTION -->
+  <div class="p-5 text-center bg-light rounded-4 shadow-sm">
+    <h1 class="display-4 fw-bold">Welcome to ChatAi, {{ username }}!</h1>
+    <p class="lead text-muted">Your personal portal with AI chatbot, profile management, analytics, and more.</p>
+    <a routerLink="/chatbot" class="btn btn-primary btn-lg mt-3">
+      <i class="bi bi-robot me-2"></i> Open Chatbot
+    </a>
+  </div>
+
+  <!-- FEATURES / CARDS SECTION -->
+  <div class="row mt-5 g-4">
+    <div class="col-md-4">
+      <div class="card h-100 shadow-sm border-0 hover-shadow">
+        <div class="card-body text-center">
+          <i class="bi bi-person-circle display-3 text-primary mb-3"></i>
+          <h5 class="card-title fw-bold">Profile</h5>
+          <p class="card-text text-muted">View and update your profile information quickly and securely.</p>
+          <a routerLink="/profile" class="btn btn-outline-primary mt-2">Go to Profile</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card h-100 shadow-sm border-0 hover-shadow">
+        <div class="card-body text-center">
+          <i class="bi bi-chat-dots display-3 text-success mb-3"></i>
+          <h5 class="card-title fw-bold">Chatbot</h5>
+          <p class="card-text text-muted">Interact with our AI-powered chatbot for advice, help, and guidance.</p>
+          <a routerLink="/chatbot" class="btn btn-outline-success mt-2">Chat Now</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card h-100 shadow-sm border-0 hover-shadow">
+        <div class="card-body text-center">
+          <i class="bi bi-info-circle display-3 text-warning mb-3"></i>
+          <h5 class="card-title fw-bold">About</h5>
+          <p class="card-text text-muted">Learn more about this portal and the features it provides.</p>
+          <a routerLink="/about" class="btn btn-outline-warning mt-2">Learn More</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- STATS / INFO SECTION -->
+  <div class="row mt-5 text-center">
+    <div class="col-md-3 mb-3">
+      <div class="p-4 bg-primary text-white rounded-3 shadow-sm">
+        <h2 class="fw-bold">120+</h2>
+        <p class="mb-0">Active Users</p>
+      </div>
+    </div>
+    <div class="col-md-3 mb-3">
+      <div class="p-4 bg-success text-white rounded-3 shadow-sm">
+        <h2 class="fw-bold">350+</h2>
+        <p class="mb-0">Chats Answered</p>
+      </div>
+    </div>
+    <div class="col-md-3 mb-3">
+      <div class="p-4 bg-warning text-white rounded-3 shadow-sm">
+        <h2 class="fw-bold">50+</h2>
+        <p class="mb-0">Profile Updates</p>
+      </div>
+    </div>
+    <div class="col-md-3 mb-3">
+      <div class="p-4 bg-info text-white rounded-3 shadow-sm">
+        <h2 class="fw-bold">24/7</h2>
+        <p class="mb-0">Support</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- FAQ / FEATURES SECTION -->
+  <div class="mt-5">
+    <h3 class="mb-4 text-center fw-bold">Key Features</h3>
+    <div class="row g-4">
+      <div class="col-md-6">
+        <div class="p-4 border rounded-3 shadow-sm">
+          <h5 class="fw-bold"><i class="bi bi-speedometer2 me-2"></i>Fast and Responsive</h5>
+          <p class="text-muted mb-0">Enjoy a smooth experience with fast-loading pages and responsive design for all devices.</p>
+        </div>
+      </div>
+      <div class="col-md-6">
+        <div class="p-4 border rounded-3 shadow-sm">
+          <h5 class="fw-bold"><i class="bi bi-shield-check me-2"></i>Secure</h5>
+          <p class="text-muted mb-0">Your profile and chatbot interactions are safely stored in your browser via local storage.</p>
+        </div>
+      </div>
+      <div class="col-md-6">
+        <div class="p-4 border rounded-3 shadow-sm">
+          <h5 class="fw-bold"><i class="bi bi-robot me-2"></i>AI Chatbot</h5>
+          <p class="text-muted mb-0">Get instant help, guidance, and advice from our AI-powered chatbot integrated directly in the portal.</p>
+        </div>
+      </div>
+      <div class="col-md-6">
+        <div class="p-4 border rounded-3 shadow-sm">
+          <h5 class="fw-bold"><i class="bi bi-bar-chart-line me-2"></i>Dashboard</h5>
+          <p class="text-muted mb-0">Track your activity, chats, and profile stats all in one organized and modern dashboard.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+<footer class="bg-primary text-white mt-5 pt-5 pb-4">
+  <div class="container">
+
+    <div class="row">
+
+      <!-- About / Brand -->
+      <div class="col-md-4 mb-4">
+        <h5 class="fw-bold">ChatAi</h5>
+        <p class="text-muted">Your personal portal with AI chatbot, profile management, analytics, and more.</p>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="col-md-4 mb-4">
+        <h5 class="fw-bold">Quick Links</h5>
+        <ul class="list-unstyled">
+          <li><a routerLink="/home" class="text-white text-decoration-none">Home</a></li>
+          <li><a routerLink="/chatbot" class="text-white text-decoration-none">Chatbot</a></li>
+          <li><a routerLink="/about" class="text-white text-decoration-none">About</a></li>
+          <li><a routerLink="/profile" class="text-white text-decoration-none">Profile</a></li>
+        </ul>
+      </div>
+
+      <!-- Social / Contact -->
+      <div class="col-md-4 mb-4">
+        <h5 class="fw-bold">Connect With Us</h5>
+        <div class="d-flex gap-3">
+          <a href="#" class="text-white fs-4"><i class="bi bi-facebook"></i></a>
+          <a href="#" class="text-white fs-4"><i class="bi bi-twitter"></i></a>
+          <a href="#" class="text-white fs-4"><i class="bi bi-instagram"></i></a>
+          <a href="#" class="text-white fs-4"><i class="bi bi-linkedin"></i></a>
+        </div>
+      </div>
+
+    </div>
+
+    <hr class="border-light">
+
+    <div class="row">
+      <div class="col text-center">
+        <p class="mb-0 text-muted">&copy; {{ currentYear }} MyPortal. All Rights Reserved.</p>
+      </div>
+    </div>
+
+  </div>
+</footer>
+</div>
